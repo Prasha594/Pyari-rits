@@ -1,0 +1,135 @@
+:root{
+  --bg1: #ff9a9e;
+  --bg2: #fad0c4;
+  --accent: #ff1493;
+  --deep: #5a005a;
+  --glass: rgba(255,255,255,0.14);
+  --glass-2: rgba(255,255,255,0.06);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Poppins", "Comic Sans MS", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(255,255,255,0.12), transparent),
+              linear-gradient(120deg,var(--bg1),var(--bg2));
+  color:var(--deep);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+}
+
+/* Container */
+.container{
+  width:100%;
+  max-width:920px;
+  text-align:center;
+  padding:28px;
+}
+
+/* Neon heading */
+.neon{
+  margin:0 0 18px 0;
+  font-size: clamp(26px, 6vw, 48px);
+  color: white;
+  text-shadow:
+    0 2px 0 rgba(0,0,0,0.25),
+    0 0 12px rgba(255,20,147,0.25),
+    0 0 30px rgba(255,20,147,0.18);
+  letter-spacing:1px;
+}
+
+/* Card */
+.card{
+  background: linear-gradient(180deg,var(--glass),var(--glass-2));
+  border-radius:18px;
+  padding:28px;
+  box-shadow: 0 12px 30px rgba(90,0,90,0.12);
+  backdrop-filter: blur(6px) saturate(120%);
+  border: 1px solid rgba(255,255,255,0.12);
+  overflow:visible;
+  position:relative;
+}
+
+/* Message lines */
+.message-lines{
+  min-height:220px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  align-items:center;
+  justify-content:center;
+  padding:8px 12px;
+}
+
+/* Each line box */
+.line{
+  font-size: clamp(16px, 3.6vw, 22px);
+  color: #2b002b;
+  background: linear-gradient(90deg, rgba(255,255,255,0.3), rgba(255,255,255,0.05));
+  padding:14px 18px;
+  border-radius:12px;
+  width:100%;
+  max-width:760px;
+  box-shadow: 0 8px 18px rgba(90,0,90,0.06);
+  transform-origin: center;
+  opacity:0;
+  transform: translateY(18px) scale(0.98);
+}
+
+/* emphasis style */
+.heart {
+  color: var(--accent);
+  font-weight:800;
+  text-shadow: 0 2px 8px rgba(255,20,147,0.12);
+}
+
+/* Controls */
+.controls{
+  margin-top:18px;
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.btn{
+  background: linear-gradient(180deg,#ffffff,#ffe6f3);
+  border: none;
+  padding:10px 14px;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:600;
+  box-shadow: 0 6px 14px rgba(90,0,90,0.06);
+}
+.btn:active{transform:translateY(2px)}
+
+/* Footer */
+.footer{
+  margin-top:20px;
+  font-size:15px;
+  color:rgba(90,0,90,0.8);
+}
+
+/* Confetti canvas container - will hold absolutely positioned icons */
+.confetti-canvas{
+  pointer-events:none;
+  position: absolute;
+  left:0;
+  right:0;
+  top:0;
+  bottom:0;
+  overflow:visible;
+  z-index:4;
+}
+
+/* small responsive adjustments */
+@media (max-width:420px){
+  .card{padding:18px}
+  .line{padding:12px}
+  .controls{gap:8px}
+  .btn{padding:8px 10px; font-size:14px}
+}

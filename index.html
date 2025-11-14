@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>For Pyaaaariiii Riiiiitttttsss — Happy Birthday 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage" role="main" aria-labelledby="title">
+    <div class="container">
+      <h1 id="title" class="neon">🎂 For Pyaaaariiii Riiiiitttttsss 🎂</h1>
+
+      <div id="card" class="card" aria-live="polite">
+        <div id="messageLines" class="message-lines">
+          <!-- Lines will be injected by JavaScript -->
+        </div>
+
+        <div class="controls">
+          <button id="skipBtn" class="btn">Skip / Reveal All</button>
+          <button id="replayBtn" class="btn">Replay</button>
+          <button id="musicBtn" class="btn">Play Music</button>
+        </div>
+      </div>
+
+      <div id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></div>
+      <footer class="footer">💖 Made with all my love — especially for Riiiiitttttsss 💖</footer>
+    </div>
+  </main>
+
+  <audio id="bgAudio" src="song.mp3" preload="none"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
